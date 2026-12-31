@@ -1,0 +1,2 @@
+# First four feature ideas did not pass
+Tested on 1,183 validation matches against the full-tour model (Brier 0.19994). Serve and return strength on clay only: 0.20017, slightly worse. Age gap in best of 5 only: 0.19987, no clear gain. Adding ratings from charted matches: 0.19922, the largest gain, but the interval still included zero. Surface rating on grass only: 0.19994, no change. The current model was kept.
