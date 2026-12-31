@@ -1,0 +1,214 @@
+{
+  "model": {
+    "points": {
+      "train": 1525733,
+      "val": 179730,
+      "test": 194309
+    },
+    "parameters": 421234,
+    "test": {
+      "next_event_loss": 1.8822896142716494,
+      "point_winner_loss": 0.6595907884432005,
+      "events": 1100881
+    },
+    "test_names_hidden": {
+      "next_event_loss": 1.9124412577159882,
+      "point_winner_loss": 0.6608371070263043,
+      "events": 1100881
+    },
+    "baselines": {
+      "next_event_loss": 2.1101268382075715,
+      "point_winner_loss": 0.6655230643152857
+    },
+    "direction": {
+      "accuracy": 0.4793439295430704,
+      "shots": 703522
+    }
+  },
+  "validation": {
+    "shots": {
+      "all": {
+        "choices": 611246,
+        "followed_share": 0.39012770635717864,
+        "followed_vs_not": {
+          "value": 0.03490520406084425,
+          "low": 0.03227819956783614,
+          "high": 0.03764080778201105
+        },
+        "generic_followed_vs_not": {
+          "value": 0.03224393193809684,
+          "low": 0.029619491366328243,
+          "high": 0.03471722229707526
+        },
+        "plans_disagree": 98722,
+        "specific_vs_generic_when_they_disagree": {
+          "value": 0.00846133041461616,
+          "low": 0.00036418472168164606,
+          "high": 0.016327511746471925
+        }
+      },
+      "serves": {
+        "choices": 131206,
+        "followed_share": 0.37461701446580187,
+        "followed_vs_not": {
+          "value": 0.026723733473469607,
+          "low": 0.021224962856781566,
+          "high": 0.03189040454348317
+        },
+        "generic_followed_vs_not": {
+          "value": 0.03025564153244886,
+          "low": 0.025154939483811527,
+          "high": 0.035623982926446085
+        },
+        "plans_disagree": 28001,
+        "specific_vs_generic_when_they_disagree": {
+          "value": -0.011064126021651043,
+          "low": -0.026290153120097682,
+          "high": 0.004249966143442886
+        }
+      },
+      "rally_shots": {
+        "choices": 480040,
+        "followed_share": 0.394367136071994,
+        "followed_vs_not": {
+          "value": 0.03755817492095401,
+          "low": 0.034682052095327334,
+          "high": 0.04060574866641887
+        },
+        "generic_followed_vs_not": {
+          "value": 0.03308955098477284,
+          "low": 0.030296823381442864,
+          "high": 0.03606632156195187
+        },
+        "plans_disagree": 70721,
+        "specific_vs_generic_when_they_disagree": {
+          "value": 0.017003668352157005,
+          "low": 0.008397671497365027,
+          "high": 0.026252119616957486
+        }
+      }
+    },
+    "matches": {
+      "player_matches": 1717,
+      "matches": 1028,
+      "gain_per_sd": {
+        "value": 0.00850378514431841,
+        "low": -0.00928362834374487,
+        "high": 0.024898790423508278
+      },
+      "thirds": [
+        {
+          "followed": "least",
+          "n": 573,
+          "won": 0.41535776614310643,
+          "expected": 0.43590729880260654
+        },
+        {
+          "followed": "middle",
+          "n": 572,
+          "won": 0.4807692307692308,
+          "expected": 0.4698671820398836
+        },
+        {
+          "followed": "most",
+          "n": 572,
+          "won": 0.4825174825174825,
+          "expected": 0.48824963063543714
+        }
+      ]
+    }
+  },
+  "test": {
+    "shots": {
+      "all": {
+        "choices": 555123,
+        "followed_share": 0.38886877322683444,
+        "followed_vs_not": {
+          "value": 0.03437787066404539,
+          "low": 0.031772112229356275,
+          "high": 0.03709561820371566
+        },
+        "generic_followed_vs_not": {
+          "value": 0.03022038900484325,
+          "low": 0.027536385978070548,
+          "high": 0.03285197816123581
+        },
+        "plans_disagree": 94399,
+        "specific_vs_generic_when_they_disagree": {
+          "value": 0.013462583795722374,
+          "low": 0.0062152520124955585,
+          "high": 0.021132510742999242
+        }
+      },
+      "serves": {
+        "choices": 121859,
+        "followed_share": 0.37991449133835004,
+        "followed_vs_not": {
+          "value": 0.031233193308358026,
+          "low": 0.02515074952704444,
+          "high": 0.037497061947900534
+        },
+        "generic_followed_vs_not": {
+          "value": 0.03411031485628902,
+          "low": 0.027872769603882675,
+          "high": 0.04033407326631685
+        },
+        "plans_disagree": 26203,
+        "specific_vs_generic_when_they_disagree": {
+          "value": -0.0076575246308268966,
+          "low": -0.020364856848706092,
+          "high": 0.006942760053231649
+        }
+      },
+      "rally_shots": {
+        "choices": 433264,
+        "followed_share": 0.3913872373425902,
+        "followed_vs_not": {
+          "value": 0.03560247731784812,
+          "low": 0.032415661686928866,
+          "high": 0.038783200560328156
+        },
+        "generic_followed_vs_not": {
+          "value": 0.029503210136496403,
+          "low": 0.026292572522957133,
+          "high": 0.03285909386903023
+        },
+        "plans_disagree": 68196,
+        "specific_vs_generic_when_they_disagree": {
+          "value": 0.021908455266897102,
+          "low": 0.012860517820953064,
+          "high": 0.03144345137525166
+        }
+      }
+    },
+    "matches": {
+      "player_matches": 1088,
+      "matches": 714,
+      "gain_per_sd": {
+        "value": 0.022665610785297288,
+        "low": -0.0008347688171624384,
+        "high": 0.043632815640316444
+      },
+      "thirds": [
+        {
+          "followed": "least",
+          "n": 363,
+          "won": 0.3939393939393939,
+          "expected": 0.4249541161900698
+        },
+        {
+          "followed": "middle",
+          "n": 362,
+          "won": 0.48342541436464087,
+          "expected": 0.4578745394076545
+        },
+        {
+          "followed": "most",
+          "n": 363,
+          "won": 0.47107438016528924,
+          "expected": 0.4771580848255337
+        }
+      ]
+    }
+  }
+}
