@@ -1,0 +1,10 @@
+data/*.parquet
+data/*.log
+raw/
+arch/
+__pycache__/
+.pytest_cache/
+.env
+data/*.npz
+data/rally_index.json
+reports/old/
